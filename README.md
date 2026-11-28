@@ -77,22 +77,29 @@ Ambil screenshot asli dari emulator/HP dan simpan pada folder `screenshots/` den
 - `flutter_test.png` — hasil perintah `flutter test`.
 
 ### Beranda sebelum tugas dicentang
-![Beranda sebelum](screenshots/home_before.png)
+<img width="536" height="767" alt="image" src="https://github.com/user-attachments/assets/6a382065-09ab-454f-9bbd-afb4c1e75de4" />
+
+
 
 ### Beranda setelah tugas dicentang
-![Beranda sesudah](screenshots/home_after.png)
+<img width="540" height="767" alt="image" src="https://github.com/user-attachments/assets/6353e358-7f1b-40b2-9681-54d4c65b4e33" />
+
 
 ### Jadwal
-![Jadwal](screenshots/schedule.png)
+<img width="543" height="763" alt="image" src="https://github.com/user-attachments/assets/4e61be6a-a426-4477-a2c1-5e1cea862923" />
+
 
 ### Tugas
-![Tugas](screenshots/tasks.png)
+<img width="541" height="767" alt="image" src="https://github.com/user-attachments/assets/aa588286-9452-42bc-899e-acef2d13f698" />
+
 
 ### Pengumuman
-![Pengumuman](screenshots/announcements.png)
+<img width="533" height="767" alt="image" src="https://github.com/user-attachments/assets/de4d578a-2ebf-4afc-b5d7-7dcccce3e003" />
+
 
 ### Hasil flutter test
-![Hasil test](screenshots/flutter_test.png)
+<img width="505" height="173" alt="image" src="https://github.com/user-attachments/assets/e587c5c6-0101-4bd1-b243-ef07bd0d0054" />
+
 
 ## Catatan
 Data pada aplikasi merupakan data contoh yang dibuat oleh `CampusService`, bukan data akademik kampus sungguhan. Jadwal Beranda mengikuti hari pada perangkat saat aplikasi dijalankan.
